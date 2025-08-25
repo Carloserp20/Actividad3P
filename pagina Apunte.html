@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipos de Plots en R</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f7;
+            margin: 40px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .card h2 {
+            font-size: 18px;
+            color: #2980b9;
+            margin-bottom: 10px;
+        }
+        .card p {
+            margin: 8px 0;
+            font-size: 14px;
+            color: #333;
+        }
+        .card code {
+            display: block;
+            background-color: #ecf0f1;
+            padding: 6px;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #2c3e50;
+            margin-top: 10px;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tipos de Plots en R Base</h1>
+    <div class="container">
+
+        <div class="card">
+            <h2>Gráfico de dispersión</h2>
+            <p>Muestra la relación entre dos variables numéricas. Ideal para análisis exploratorio.</p>
+            <code>plot(x, y)</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico de líneas</h2>
+            <p>Conecta los puntos con líneas. Útil para series temporales.</p>
+            <code>plot(x, y, type="l")</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico de barras</h2>
+            <p>Representa datos categóricos con barras verticales u horizontales.</p>
+            <code>barplot(valores)</code>
+        </div>
+
+        <div class="card">
+            <h2>Histograma</h2>
+            <p>Muestra la distribución de una variable numérica.</p>
+            <code>hist(x)</code>
+        </div>
+
+        <div class="card">
+            <h2>Boxplot (diagrama de caja)</h2>
+            <p>Resume la distribución de datos con mediana, cuartiles y valores atípicos.</p>
+            <code>boxplot(x)</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico circular</h2>
+            <p>Representa proporciones en forma de sectores circulares.</p>
+            <code>pie(x)</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico de funciones</h2>
+            <p>Dibuja funciones matemáticas en un intervalo definido.</p>
+            <code>plot(function(x) x^2, from=-10, to=10)</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico de series temporales</h2>
+            <p>Visualiza datos ordenados cronológicamente.</p>
+            <code>plot(ts_objeto)</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico de correlación múltiple</h2>
+            <p>Muestra relaciones entre varias variables numéricas.</p>
+            <code>plot(data_frame)</code>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico escalera o histograma vertical</h2>
+            <p>Similar a un histograma, pero con líneas verticales.</p>
+            <code>plot(x, y, type="h")</code>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Fuente: Gráficos en R base. Desarrollado por ChatGPT.</p>
+    </footer>
+
+</body>
+</html>
